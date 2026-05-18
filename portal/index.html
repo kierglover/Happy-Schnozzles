@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Signup</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/supabase.js"></script>
+  <script src="./js/auth.js"></script>
+</head>
+
+<body class="p-10">
+
+  <h1 class="text-xl mb-4">Signup</h1>
+
+  <form id="signup-form" class="space-y-2">
+    <input id="email" class="border p-2 w-full" placeholder="Email" />
+    <input id="password" type="password" class="border p-2 w-full" placeholder="Password" />
+    <button class="bg-black text-white px-4 py-2">Create Account</button>
+  </form>
+
+  <a href="/login.html">Login</a>
+
+</body>
+</html>

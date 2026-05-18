@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/supabase.js"></script>
+  <script src="./js/requireAuth.js"></script>
+  <script src="./js/dashboard.js"></script>
+  <script src="./js/dogs.js"></script>
+</head>
+
+<body class="p-10">
+
+  <h1 class="text-2xl">Dashboard</h1>
+
+  <button onclick="logout()" class="mt-2 bg-red-500 text-white px-3 py-1">
+    Logout
+  </button>
+
+  <hr class="my-6">
+
+  <h2 class="text-xl">Add Dog</h2>
+
+  <form id="dog-form" class="space-y-2">
+    <input id="dog-name" class="border p-2 w-full" placeholder="Dog name" />
+    <input id="breed" class="border p-2 w-full" placeholder="Breed" />
+    <button class="bg-black text-white px-4 py-2">Save Dog</button>
+  </form>
+
+  <h2 class="text-xl mt-8">My Dogs</h2>
+  <div id="dogs-list"></div>
+
+</body>
+</html>
